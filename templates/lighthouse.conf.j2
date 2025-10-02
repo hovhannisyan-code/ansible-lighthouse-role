@@ -1,0 +1,11 @@
+server {
+    listen 80;
+    server_name _;
+    location / {
+        index index.html index.htm;
+        root {{ lighthouse_local_dir }};
+    }
+
+    access_log /var/log/nginx/lighthouse_access.log main;
+    error_log /var/log/nginx/lighthouse_error.log warn;
+}

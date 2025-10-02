@@ -1,0 +1,9 @@
+---
+
+- name: Start nginx
+  become: true
+  ansible.builtin.command: systemctl start nginx
+  
+- name: Reload nginx
+  become: true
+  ansible.builtin.command: systemctl reload nginx
